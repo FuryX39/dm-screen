@@ -1,0 +1,25 @@
+:root {
+  font-family: Inter, Segoe UI, Arial, sans-serif;
+  color: #ebedf0;
+  background-color: #121212;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body,
+#root {
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: radial-gradient(circle at top, #242a38, #101217 70%);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}

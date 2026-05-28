@@ -1,0 +1,77 @@
+.appShell {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.topBar {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 56px;
+  z-index: 9999;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  background: rgba(16, 18, 24, 0.88);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(6px);
+}
+
+.leftGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.hint {
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.widgetButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.widgetButtons button {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #f4f6fb;
+  border-radius: 8px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.widgetButtons button.opened {
+  border-color: #7fc3ff;
+  background: rgba(127, 195, 255, 0.2);
+}
+
+.launcherPanel {
+  position: absolute;
+  z-index: 10000;
+  top: 70px;
+  left: 14px;
+  width: 320px;
+  padding: 10px;
+  border-radius: 12px;
+  background: rgba(20, 22, 29, 0.98);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.launcherPanel input {
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+.launcherList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.launcherList button {
+  text-align: left;
+}

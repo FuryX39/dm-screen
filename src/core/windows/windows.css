@@ -1,0 +1,159 @@
+.windowFrame {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  background: rgba(25, 28, 36, 0.96);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.38);
+  overflow: hidden;
+}
+
+.windowFrame.active {
+  border-color: #79b8ff;
+}
+
+.windowHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  cursor: grab;
+  background: rgba(255, 255, 255, 0.06);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  user-select: none;
+}
+
+.windowBody {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 10px;
+}
+
+.chromeButton {
+  width: 24px;
+  height: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  cursor: pointer;
+}
+
+.chromeButton.close {
+  color: #ff8b8b;
+}
+
+.resizeHandle {
+  position: absolute;
+}
+
+.resizeHandle.right {
+  top: 42px;
+  right: 0;
+  width: 6px;
+  bottom: 0;
+  cursor: ew-resize;
+}
+
+.resizeHandle.bottom {
+  left: 0;
+  right: 6px;
+  bottom: 0;
+  height: 6px;
+  cursor: ns-resize;
+}
+
+.resizeHandle.corner {
+  right: 0;
+  bottom: 0;
+  width: 12px;
+  height: 12px;
+  cursor: nwse-resize;
+}
+
+.widgetRoot {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.toolbarRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.fieldGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fieldGrid.twoColumns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.fieldGrid label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+}
+
+.widgetRoot input,
+.widgetRoot textarea,
+.widgetRoot select,
+.widgetRoot button {
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: #f5f7ff;
+  padding: 6px 8px;
+}
+
+.widgetRoot button {
+  cursor: pointer;
+}
+
+.listPanel {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 6px;
+  max-height: 280px;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.listItem {
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  color: #f4f6ff;
+  padding: 6px 8px;
+}
+
+.listItem.active {
+  border-color: #86c6ff;
+  background: rgba(134, 198, 255, 0.22);
+}
+
+.cardPanel {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 10px;
+}
+
+.playerContainer {
+  width: 100%;
+  min-height: 190px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+}
